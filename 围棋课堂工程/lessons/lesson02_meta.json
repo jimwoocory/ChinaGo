@@ -1,0 +1,33 @@
+{
+  "title": "幼儿园围棋第2课《棋子的气》｜棋迹成长中心",
+  "audioDir": "l02",
+  "outFileName": "第02课_棋子的气.html",
+  "outFolderName": "第02课_棋子的气",
+  "videos": [
+    "L2-V01", "L2-V02", "L2-V03", "L2-V04", "L2-V05", "L2-V06", "L1-V15"
+  ],
+  "assets": [
+    "brand_logo", "cursor_3d_arrow", "cursor_3d_hand", "welcome", "board", "empty", "duo", "pots", "bowlBlack", "bowlWhite",
+    "stoneBlack", "stoneWhite", "bell", "find", "spin", "award", "star", "pin",
+    "Qing_full", "Qing_base", "Qing_Happy", "Qing_Giggle", "Qing_Wonder",
+    "He_full", "He_base", "He_Happy", "He_Giggle", "He_Wonder",
+    "Pose_up", "Pose_roll", "Pose_far",
+    "grip_1_take", "grip_2_switch", "grip_3_hold", "grip_4_aim", "grip_5_place", "grip_6_done",
+    "scene_village", "scene_river", "scene_bamboo", "scene_earth_top", "scene_classroom"
+  ],
+  "steps": [
+    { "id": "S00", "minute": "0–5 分钟", "title": "找搭档 · 深呼吸问好", "shortTitle": "深呼吸问好", "phase": 1, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "用小鼻子吸一口气、呼一口气，点一点阿青和小禾！", "timerMin": 5, "teacher": { "duration": "建议 5 分钟（呼吸热身与行礼分组）", "ask": "请多指教！先用小鼻子吸一口气，呼一口气。今天咱们去看看棋子是怎么呼吸的！", "watch": "两人一桌坐好行礼，带孩子们做深呼吸热身游戏引入“气”。" } },
+    { "id": "CLIP_A", "minute": "5–9 分钟", "title": "故事《石子也要呼吸》", "shortTitle": "石子呼吸", "phase": 1, "type": "story", "clipKey": "A", "autoNext": "T02", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "听听尧和丹朱说棋子怎么呼吸。", "timerMin": 4, "teacher": { "duration": "约 4 分钟（短片 + 问答互动）", "ask": "顺着线紧挨着棋子的空点叫什么？斜角没有线直接连着，算不算气？", "watch": "建立必须有横竖线直接连着才叫气的直觉。" } },
+    { "id": "T02", "minute": "9–13 分钟", "title": "点亮中间黑棋的四口气", "shortTitle": "中间四气", "phase": 2, "type": "task", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "这颗住在中间的黑棋，上、下、左、右藏着四口气。请把它的四口气全部点亮吧！", "hint": "顺着横线和竖线，找紧挨着黑棋的四个空交叉点哦！", "timerMin": 4, "teacher": { "duration": "约 4 分钟", "ask": "中间的黑棋有几扇透气小窗？如果点到斜角会怎么样？", "watch": "请 1–2 位小朋友上台点亮四口气，直观纠偏斜角与隔格误区。" } },
+    { "id": "CLIP_B", "minute": "13–16 分钟", "title": "故事《中间、边上与角上》", "shortTitle": "位置与气数", "phase": 3, "type": "story", "clipKey": "B", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "伸出小手一起比划 4、3、2！", "timerMin": 3, "teacher": { "duration": "约 3 分钟短片与口诀跟读", "ask": "跟着一起伸手指念口诀：中间四口气，边上三口气，角上两口气！", "watch": "看完短片马上进入桌上实操和身体游戏。" } },
+    { "id": "S04", "minute": "16–26 分钟", "title": "第一轮桌上游戏《你放我数》", "shortTitle": "你放我数", "phase": 3, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "一人放一颗棋子，同伴手指点着数气。", "timerMin": 10, "teacher": { "duration": "建议 10 分钟（核心线下桌上游戏）", "ask": "我放中间、边上或角上，考考好朋友能不能不数斜角、一次数对！", "watch": "老师巡视各桌，鼓励孩子互相出题考对方“中间4、边上3、角上2”。" } },
+    { "id": "S05", "minute": "26–33 分钟", "title": "课堂身体游戏《小棋子转风车》", "shortTitle": "转风车游戏", "phase": 3, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "He", "prompt": "站起来放松一下！向前后左右伸出小手变四口气；要是后背贴着墙，还剩几口气呀？", "timerMin": 7, "teacher": { "duration": "建议 7 分钟（全班起立身体游戏）", "ask": "站在教室中间有几口气？走到墙边贴住一边、躲进墙角贴住两边还剩几口气？", "watch": "用身体贴墙游戏让孩子亲身体验“边上少一口、角上少两口、被挡住气变少”。" } },
+    { "id": "CLIP_C", "minute": "33–35 分钟", "title": "故事《白棋邻居搬来啦》", "shortTitle": "白棋堵气", "phase": 4, "type": "story", "clipKey": "C", "autoNext": "T06", "ages": ["k4", "k5"], "host": "He", "prompt": "白棋坐住了黑棋的一口气，猜猜剩几口？", "timerMin": 2, "teacher": { "duration": "约 2 分钟承接短片", "ask": "原来 4 口气，白棋坐住了上面 1 口，还剩几口气？", "watch": "全班齐答“剩 3 口气”后进入上台亲手堵气。" } },
+    { "id": "T06", "minute": "35–38 分钟", "title": "亲手落白棋堵气", "shortTitle": "亲手堵气", "phase": 4, "type": "task", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "现在请你当白棋小棋手！在黑棋剩下的三口气里任选一口，放下一颗白棋挡住它吧！", "hint": "在黑棋的左边、右边或下面，任选一个发光的空交叉点放下白棋。", "timerMin": 3, "teacher": { "duration": "约 3 分钟（3岁模式自动切换为拍亮四扇小气窗游戏）", "ask": "白棋放在斜角能挡住黑棋的气吗？", "watch": "孩子真实落点将保留到后面的余气环节。" } },
+    { "id": "S08", "minute": "38–48 分钟", "title": "第二轮桌上游戏《关小窗》", "shortTitle": "关小窗游戏", "phase": 4, "type": "practice", "ages": ["k4", "k5"], "host": "He", "prompt": "回到桌上：一人在中间放黑棋，好朋友放一到两颗白棋去关小窗，数数还剩几口气，再换色玩一次！", "timerMin": 10, "teacher": { "duration": "建议 10 分钟（线下双人堵气游戏）", "ask": "你放黑棋开四扇窗，我放白棋关掉一两扇，快数数还剩几扇透气窗！", "watch": "最多堵两口（本课不提前讲提子），提醒两组交换黑白角色各玩一轮。" } },
+    { "id": "T09", "minute": "48–51 分钟", "title": "按气从多到少点亮", "shortTitle": "比气排序", "phase": 5, "type": "task", "ages": ["k4", "k5"], "host": "He", "prompt": "看这三颗黑棋分别住在中间、边上和角上。请按气从最多到最少，依次点亮它们吧！", "hint": "记住口诀：中间四口气最多，边上三口排第二，角上两口最少哦！", "timerMin": 3, "teacher": { "duration": "约 3 分钟", "ask": "中间、边上、角上，谁的气排第一？谁最少？", "watch": "巩固 4 ＞ 3 ＞ 2 的直观空间对比。" } },
+    { "id": "T10", "minute": "51–55 分钟", "title": "还剩几口气？", "shortTitle": "余气与扩展", "phase": 5, "type": "task", "ages": ["k4", "k5"], "host": "Qing", "prompt": "看咱们的棋盘：黑棋原有四口气，两颗白棋挡住了两口，现在还剩几口气呢？", "hint": "数一数棋盘上还亮着金光的小气点有几个呀？", "timerMin": 4, "teacher": { "duration": "约 4 分钟（含可选「堵气减法」扩展）", "ask": "4 口气被挡住 2 口，还剩几口亮晶晶的气？", "watch": "主流程选对 2 口气即可；班级时间充裕时可点开「扩展训练：堵气减法」直观演示 4口气 − 2口气 = 2口气（余气）。" } },
+    { "id": "CLIP_D", "minute": "55–57 分钟", "title": "回顾《有气才神气》", "shortTitle": "课堂回顾", "phase": 6, "type": "story", "clipKey": "D", "autoNext": "S11", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "一起大声念口诀复习今天的新本领！", "timerMin": 2, "teacher": { "duration": "约 2 分钟回顾短片", "ask": "中间四、边上三、角上二，斜角不算气！", "watch": "3岁模式自动播简洁回顾版。" } },
+    { "id": "S11", "minute": "57–60 分钟", "title": "道谢行礼 · 按色收棋", "shortTitle": "收棋道谢", "phase": 6, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "He", "prompt": "谢谢你陪我下棋！请按颜色把黑棋和白棋送回各自的棋盒，请老师清点确认吧。", "timerMin": 3, "teacher": { "duration": "建议 3 分钟（线下收棋与结课礼仪）", "ask": "按颜色收齐黑白棋片，向好朋友鞠躬道谢！", "watch": "清点无遗漏后圆满下课。" } }
+  ]
+}

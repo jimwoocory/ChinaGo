@@ -1,0 +1,10 @@
+围棋课堂工程/out/
+围棋课堂工程/_旧版备份/
+围棋课堂工程/assets/audio/_cache/
+围棋课堂工程/video_prod/returned/
+**/__pycache__/
+**/*.pyc
+*.tmp
+node_modules/
+.DS_Store
+Thumbs.db

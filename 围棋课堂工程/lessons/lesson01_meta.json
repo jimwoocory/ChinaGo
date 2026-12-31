@@ -1,0 +1,35 @@
+{
+  "title": "幼儿园围棋第1课《围棋的起源与规则》｜棋迹成长中心",
+  "audioDir": "l01",
+  "outFileName": "第01课_围棋的起源与规则.html",
+  "outFolderName": "第01课_围棋的起源与规则",
+  "videos": [
+    "L1-V01", "L1-V02", "L1-V03", "L1-V04", "L1-V05",
+    "L1-V06", "L1-V07", "L1-V08", "L1-V09", "L1-V10",
+    "L1-V11", "L1-V12", "L1-V13", "L1-V14", "L1-V15"
+  ],
+  "assets": [
+    "brand_logo", "cursor_3d_arrow", "cursor_3d_hand", "welcome", "board", "empty", "duo", "pots", "bowlBlack", "bowlWhite",
+    "stoneBlack", "stoneWhite", "bell", "find", "spin", "award", "star", "pin",
+    "Qing_full", "Qing_base", "Qing_Happy", "Qing_Giggle", "Qing_Wonder",
+    "He_full", "He_base", "He_Happy", "He_Giggle", "He_Wonder",
+    "Pose_up", "Pose_roll", "Pose_far",
+    "grip_1_take", "grip_2_switch", "grip_3_hold", "grip_4_aim", "grip_5_place", "grip_6_done",
+    "scene_village", "scene_river", "scene_bamboo", "scene_earth_top", "scene_classroom"
+  ],
+  "steps": [
+    { "id": "S00", "minute": "0–5 分钟", "title": "找搭档 · 问好选色", "shortTitle": "问好选色", "phase": 1, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "点一点阿青和小禾，向小伙伴问好。", "timerMin": 5, "teacher": { "duration": "建议 5 分钟（线下分组与礼仪互动）", "ask": "请多指教！这一盘你拿哪种颜色？下一盘，咱们换一换。", "watch": "组织小朋友两人一桌面对面坐好、鞠躬行礼，分发黑白大号棋片。" } },
+    { "id": "CLIP_A", "minute": "5–9 分钟", "title": "故事《尧与丹朱》", "shortTitle": "尧与丹朱", "phase": 1, "type": "story", "clipKey": "A", "autoNext": "T02", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "一起听尧和丹朱的故事吧！", "timerMin": 4, "teacher": { "duration": "约 4 分钟（2分钟短片 + 2分钟师生问答）", "ask": "平时跑得最快的丹朱为什么停了下来？下围棋时黑棋和白棋谁先出发？", "watch": "播完后带全班大声齐答“黑棋先下”，自然衔接认识棋盘。" } },
+    { "id": "T02", "minute": "9–13 分钟", "title": "九路棋盘找天元", "shortTitle": "找天元", "phase": 2, "type": "task", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "记住黑棋先下哦！九路棋盘上有五颗小星星，你能点一点正中间的天元吗？", "hint": "顺着最中间的横线和竖线看过去，它们碰头的地方在哪儿呢？", "timerMin": 4, "teacher": { "duration": "约 4 分钟（可切换展示19路大棋盘）", "ask": "正中间的星位叫什么？印在盘上的小黑点拿不起来，算不算棋子呀？", "watch": "请小朋友上台点出天元，顺带口头区分印刷星位与真正的棋子。" } },
+    { "id": "T04", "minute": "13–18 分钟", "title": "标准执子与交叉点", "shortTitle": "执子与交叉点", "phase": 2, "type": "task", "ages": ["age3", "k4", "k5"], "host": "He", "prompt": "第一步，请点一点任意一条平平的横线。", "hint": "横线是左右平平躺着的线，竖线是直直站着的线哦！", "timerMin": 5, "teacher": { "duration": "约 5 分钟（可点放大示范带全班徒手空夹练习）", "ask": "伸出右手跟老师一起做：中指指腹在上轻压，食指指甲面在下托住！", "watch": "先用 0.5x 慢动作与特写镜带孩子们空手比划执子，再请孩子上台点出横线、竖线和交叉点。" } },
+    { "id": "CLIP_B", "minute": "18–21 分钟", "title": "示范《一颗棋放哪里》", "shortTitle": "放棋示范", "phase": 3, "type": "story", "clipKey": "B", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "看看阿青和小禾怎么稳稳放棋子。", "timerMin": 3, "teacher": { "duration": "约 3 分钟动作与落点示范", "ask": "放进小方格中间对不对？边上的丁字和角上的拐弯是不是交叉点？", "watch": "看清落子必须对准两条线碰头的交叉点，黑先白后一人一步。" } },
+    { "id": "S04", "minute": "21–31 分钟", "title": "第一轮桌上互动 · 轮流放棋", "shortTitle": "桌上放棋", "phase": 3, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "两人轮流在桌上放棋子。", "timerMin": 10, "teacher": { "duration": "建议 10 分钟（核心线下桌上实操）", "ask": "黑棋先下，白棋跟上；放好一颗，小手收回来等好朋友！", "watch": "老师离开大屏逐桌巡视纠正执子手势：3岁班轮流放2颗，中大班轮流放满4颗并隔空指认黑白配对。" } },
+    { "id": "S05", "minute": "31–38 分钟", "title": "课堂身体游戏《手臂交叉点》", "shortTitle": "身体游戏", "phase": 3, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "He", "prompt": "站起来动一动，手臂变横线和竖线！", "timerMin": 7, "teacher": { "duration": "建议 7 分钟（全班起立互动游戏）", "ask": "老师喊“横线”“竖线”“交叉点木头人”，看谁找得又快又稳！", "watch": "带小朋友起立舒展身体、两人搭手臂找交叉点，彻底释放久坐疲劳。" } },
+    { "id": "CLIP_C", "minute": "38–40 分钟", "title": "承接《下到哪儿了》", "shortTitle": "下到哪了", "phase": 4, "type": "story", "clipKey": "C", "autoNext": "T06", "ages": ["k4", "k5"], "host": "Qing", "prompt": "已经下了四颗，第五颗轮到谁呢？", "timerMin": 2, "teacher": { "duration": "约 2 分钟承接短片", "ask": "两颗黑棋配两颗白棋，接下来第五颗轮到哪种颜色出发？", "watch": "全班齐答“黑棋”后自动进入上台落第五手。" } },
+    { "id": "T06", "minute": "40–42 分钟", "title": "原盘接下第五手", "shortTitle": "接第五手", "phase": 4, "type": "task", "ages": ["age3", "k4", "k5"], "host": "He", "prompt": "现在请你当黑棋小棋手！找一个空的交叉点，边上、角上或中间都可以，放下第五颗黑棋吧。", "hint": "看一看空空的交叉点，对准两条线碰头处轻轻点下去！", "timerMin": 3, "teacher": { "duration": "约 2–3 分钟（3岁模式自动切换为一黑一白双子游戏）", "ask": "放下第五颗黑棋后，下一手又该轮到谁跟上啦？", "watch": "请一位小朋友上台示范落第五手，口头追问下一手轮白棋即可，把更多时间留给桌上对弈。" } },
+    { "id": "S08", "minute": "42–52 分钟", "title": "第二轮桌上游戏 · 换色对弈", "shortTitle": "换色对弈", "phase": 4, "type": "practice", "ages": ["k4", "k5"], "host": "Qing", "prompt": "回到桌上的四颗棋，接上第五颗；然后清盘换颜色，再轮流下五颗吧！", "timerMin": 10, "teacher": { "duration": "建议 10 分钟（线下换色对弈游戏）", "ask": "刚才拿白棋的小朋友换拿黑棋，这次换你先出发啦！", "watch": "让每个孩子都完整体验执黑先下与安静等待同伴落子。" } },
+    { "id": "T09", "minute": "52–55 分钟", "title": "数一数 · 四颗添一颗", "shortTitle": "数数与扩展", "phase": 5, "type": "task", "ages": ["k4", "k5"], "host": "He", "prompt": "盘上已经有四颗了，再添上一颗，接着往下数是几颗呢？选一选点卡吧。", "hint": "不用从头数，伸出四根手指再添一根，是几呀？", "timerMin": 3, "teacher": { "duration": "约 3 分钟（含可选「分颜色相加」扩展）", "ask": "4 颗添 1 颗是 5 颗！如果按颜色分开看，是几颗黑棋加几颗白棋呀？", "watch": "主流程答完 5 颗即可过关；班级时间充裕时可点开「扩展训练：分颜色相加」讲解 3颗黑棋+2颗白棋=5颗棋子（总和）。" } },
+    { "id": "CLIP_D", "minute": "55–57 分钟", "title": "回顾《换你啦》", "shortTitle": "课堂回顾", "phase": 6, "type": "story", "clipKey": "D", "autoNext": "S11", "ages": ["age3", "k4", "k5"], "host": "Qing", "prompt": "一起回顾今天学到的小秘密！", "timerMin": 2, "teacher": { "duration": "约 2 分钟回顾短片", "ask": "两条线碰头的地方叫什么？", "watch": "鼓励小朋友大声齐答“交叉点”。" } },
+    { "id": "S11", "minute": "57–60 分钟", "title": "道谢行礼 · 按色收棋", "shortTitle": "收棋道谢", "phase": 6, "type": "practice", "ages": ["age3", "k4", "k5"], "host": "He", "prompt": "谢谢你陪我下棋！请按颜色把黑棋和白棋送回各自的棋盒里吧。", "timerMin": 3, "teacher": { "duration": "建议 3 分钟（线下收棋与结课礼仪）", "ask": "黑棋回黑盒，白棋回白盒，收好后向好朋友鞠躬说“谢谢你陪我下棋”！", "watch": "培养围棋有始有终的礼仪习惯。" } }
+  ]
+}
